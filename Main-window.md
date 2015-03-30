@@ -1,1 +1,1 @@
-![Screenshot of a program](https://www.dropbox.com/s/8ki54ydt8yeg025/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%202015-03-30%2009.03.08.png?dl=0!)
+[Screenshot of a program](https://www.dropbox.com/s/aagoq5klv5y0th4/%D0%A1%D0%BA%D1%80%D0%B8%D0%BD%D1%88%D0%BE%D1%82%202015-03-30%2009.04.06.png?dl=0)
